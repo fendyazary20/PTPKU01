@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dashboard Analitik Absensi & Lembur - PT Perkebunan Kaltim Utama 1
 
 Capstone (Scientific Method): *Analisis Tren Data Historis Absensi dan Lembur Karyawan Menggunakan
@@ -62,3 +63,7 @@ tests/              unit test + smoke test (+ sample_data.py: data sintetis khus
 - Metode terbaik: Silhouette tertinggi dan DBI terendah; bila keduanya berselisih, Silhouette menjadi penentu dan perbedaan dijelaskan.
 - Kebijakan mitra: lembur pada status cuti/sakit/izin/mangkir bukan anomali; lembur minimal 4 jam hanya ditandai. Semuanya dihitung.
 - Filter sidebar hanya memengaruhi EDA; clustering memakai seluruh data.
+=======
+# PTPKU01
+capstone project
+>>>>>>> db90c58b4016983fa070969cefaa3a788eedf17a
